@@ -1,0 +1,6 @@
+# Repo publik ini HANYA memuat userscript ter-obfuscate + README.
+# Sumber asli, tooling, dan file lokal TIDAK di-push.
+/*
+!.gitignore
+!README.md
+!add-on-aio-auto-coding.user.js
